@@ -1,0 +1,6 @@
+streamlit
+tiktoken
+langdetect
+sumy
+nltk
+pandas
